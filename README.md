@@ -173,6 +173,8 @@ Garage 3D was created to explore the possibilities of modern browser-based 3D de
 - WebGL performance
 - Combining traditional web development with 3D experiences
 
+⭐ If you found the project useful or interesting, consider giving the repository a star.
+
 ---
 
 <div align="center">
