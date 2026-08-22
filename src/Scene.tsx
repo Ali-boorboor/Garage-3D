@@ -1,3 +1,4 @@
+import GarageModel from "@/components/three/GarageModel";
 import Lights from "@/components/three/Lights";
 import CarModel from "@/components/three/carModel";
 import CarConfigs from "@/data/CarConfigs";
@@ -28,7 +29,7 @@ const Scene = () => {
     <>
       <Lights />
 
-      {/* <GarageModel /> */}
+      <GarageModel />
 
       <CarModel
         model={gltfModel}
