@@ -1,11 +1,10 @@
-import CarConfigs from "@/data/CarConfigs";
 import Lights from "@/components/three/Lights";
 import CarModel from "@/components/three/carModel";
-import GarageModel from "@/components/three/GarageModel";
+import CarConfigs from "@/data/CarConfigs";
 import useCarPickerStore from "@/stores/useCarPickerStore";
-import { DRACOLoader, GLTFLoader } from "three/examples/jsm/Addons.js";
 import { useLoader } from "@react-three/fiber";
 import { useMemo } from "react";
+import { DRACOLoader, GLTFLoader } from "three/examples/jsm/Addons.js";
 
 const Scene = () => {
   const { car } = useCarPickerStore();
@@ -21,15 +20,15 @@ const Scene = () => {
         dracoLoader.setDecoderPath("/draco/");
         loader.setDRACOLoader(dracoLoader);
       },
-      [model]
-    )
+      [model],
+    ),
   );
 
   return (
     <>
       <Lights />
 
-      <GarageModel />
+      {/* <GarageModel /> */}
 
       <CarModel
         model={gltfModel}
